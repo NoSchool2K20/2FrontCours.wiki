@@ -1,5 +1,5 @@
 # Synthèse
-
+Par Léa, Axelle et Aymerick
 ## Sommaire
 1. [Bilan du projet](#bilan)
 2. [Méthode de travail](#methodesTravail)
