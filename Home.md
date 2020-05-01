@@ -19,7 +19,7 @@ Le développement ont été réalisés en pair programming pour une raison simpl
 Nous nous retrouvions donc régulièrement sur Discord, d'où Léa nous partageait son écran et d'où nous continuions le développement
 
 ### Tests
-Notre couverture de tests se restreint celle des tests fonctionnels réalisés avec (Cypress)[https://www.cypress.io/]. Cet outil nous a permis de simuler des scénario respectant le cahier des charges et la transmissions des bonnes informations.
+Notre couverture de tests se restreint celle des tests fonctionnels réalisés avec [Cypress](https://www.cypress.io/). Cet outil nous a permis de simuler des scénario respectant le cahier des charges et la transmissions des bonnes informations.
 <br/><br/>
 Les scénario sont accessible depuis le code source, sous le fichier _nomDeMonFichier.js_, sont éxécutables depuis la commande `npm run test`
 <br/><br/> Vous pouvez trouver ci-dessous également une capture des tests mis des en oeuvre prouvant le fonctionnement correct de notre application
