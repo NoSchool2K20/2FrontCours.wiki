@@ -16,7 +16,7 @@ Nous avons travaillé sur Ubuntu équipé de node.js. Les développements, eux, 
 ### Développement
 Nous avons travaillé en pair programming pour une raison simple : nous n'arrivions pas, Axelle et Aymerick, à déployer un environnement de développement sur nos différents poste. Léa, disposant d'un PC nativement sous Ubuntu, était parvenue, elle, à déployer les outils nécessaires.
 <br/><br/>
-Nous nous retrouvions donc régulièrement sur Discord, d'où Léa nous partageait son écran et d'où nous continuions le développement.
+Nous nous retrouvions donc régulièrement sur Discord (une après-midi par semaine minimum), d'où Léa nous partageait son écran et d'où nous continuions le développement.
 
 ### Tests
 Nous avons réalisé des tests fonctionnels avec [Cypress](https://www.cypress.io/). Cet outil nous a permis de simuler des scénarios respectant le cahier des charges et la transmission des bonnes informations.
@@ -41,6 +41,8 @@ Nous avons réalisé les visuels et fonctions suivants :
 - Grâce au Token créé à la connection nous pouvons : 
   - Réguler les droits d'affichage de certains éléments ou non selon les droits de l'utilisateur connecté (ajout de cours pour un professeur, demande d'élévation de droit si la personne n'est pas administrateur...)
 - Le composant forum
+<br/><br/>
+Pour intégrer les différents composants, nous avons utilisé la méthode 'copier-coller', C'est à dire que nous allions chercher directement sur GitHub ce dont nous avions besoin, et nous le reprenions en adaptant à notre code. Étant donné que l'équipe Authentification nous a fourni un fichier unique à intégrer pour le formulaire de connection et création de compte, la méthode a été particulièrement efficace pour cette partie.
 
 ### Les composants utilisés (ne demandant pas d'intégration particulière)
 - L'application back-end réalisée par l'équipe 1. Celle-ci nous permet notamment de :
@@ -51,5 +53,5 @@ Nous avons réalisé les visuels et fonctions suivants :
 - Le language, que nous ne maîtrisions pas vraiment
 - Les contraintes de travail avec le confinement, et notamment l'obligation de travailler en pair-programming à distance
 - Le manque d'expérience en développement front -hormis certains TPs réalisés à l'université-
-- La incompatibilité des composants les uns avec les autres (API versions 2 et 3) qui nous ont empêchés d'intégrer le composant Front
+- L' incompatibilité des composants les uns avec les autres (API versions 2 et 3) qui nous ont empêchés d'intégrer le composant Front
 - La mauvaise compréhension du Token JWT, qui nous ont fait perdre du temps notamment pour le lire
