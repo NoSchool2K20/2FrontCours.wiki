@@ -5,9 +5,15 @@ Par Léa Vandamme, Axelle Cess et Aymerick Antonelli
 2. [Méthodes de travail](#methodesTravail)
 3. [Réalisations](#realisations)
 4. [Nos difficultés](#difficulties)
+5. [Déploiement de l'application](#appdeployement)
+6. [Axes d'améliorations](#ameliorations)
 
 ## <a id="bilan"></a>Bilan du projet
----
+Nous avons réussi à déployer une application fonctionnelle répondant au mieux aux besoins exprimés par le client.
+<br/> L'ensemble des fonctionnalités et contraintes exprimés par le client pour notre projet sont fonctionnelles.
+<br/> L'application est présentable : le style permet à un utilisateur de s'y retrouver facilement sur le site mais pourrait être perfectionné.
+
+<br/><br/> Nous développons toutes les parties du bilan dans la suite de cette synthèse
 
 ## <a id="methodesTravail"></a>Méthodes de travail
 ### Environnement
@@ -32,15 +38,16 @@ Nous avons réalisé les visuels et fonctions suivants :
 - La page d'accueil (comprenant l'affichage des parcours, modules et cours correspondants)
 - L'affichage des détails d'un cours (titre, description et vidéo)
 - Le formulaire permettant de créer un cours
-- Le bouton permettant la déconnection
+- Le bouton permettant la déconnexion
 
 ### Les composants intégrés et leurs incidences dans nos développements
-- Le composant authentification ainsi que le formulaire de connection/création de compte. Celui-ci nous a permis : 
+- Le composant authentification ainsi que le formulaire de connexion/création de compte. Celui-ci nous a permis : 
   - De permettre la création d'un compte
-  - De permettre la connection à un compte
-- Grâce au Token créé à la connection nous pouvons : 
+  - De permettre la connexion à un compte
+- Grâce au Token créé à la connexion nous pouvons : 
   - Réguler les droits d'affichage de certains éléments ou non selon les droits de l'utilisateur connecté (ajout de cours pour un professeur, demande d'élévation de droit si la personne n'est pas administrateur...)
 - Le composant forum
+  - Affichage d'un channel d'échange sur le cours auquel assiste actuellement l'utilisateur
 <br/><br/>
 Pour intégrer les différents composants, nous avons utilisé la méthode 'copier-coller', C'est à dire que nous allions chercher directement sur GitHub ce dont nous avions besoin, et nous le reprenions en adaptant à notre code. Étant donné que l'équipe Authentification nous a fourni un fichier unique à intégrer pour le formulaire de connection et création de compte, la méthode a été particulièrement efficace pour cette partie.
 
@@ -55,3 +62,17 @@ Pour intégrer les différents composants, nous avons utilisé la méthode 'copi
 - Le manque d'expérience en développement front -hormis certains TPs réalisés à l'université-
 - L' incompatibilité des composants les uns avec les autres (API versions 2 et 3) qui nous ont empêchés d'intégrer le composant Front
 - La mauvaise compréhension du Token JWT, qui nous ont fait perdre du temps notamment pour le lire
+
+## <a id="appdeployement"></a>Déploiement de l'application
+### Accès à l'application déployée
+L'application est disponible à l'adresse suivante : --TODO--
+
+### Méthode de déploiement
+L'infrastructure utilisé pour le déploiement de notre application est celle de CleverCloud.
+<br/>--TODO--
+
+### Méthode de déploiement locale
+Cette information est développée dans le README.md du projet
+
+## <a id="ameliorations"></a>Nos axes d'améliorations
+- Pour pouvoir livrer un programme fonctionnel dans les temps, nous avons privilégié la fonctionnalité à la qualité esthétique. Ainsi, certains affichages, notamment celui du forum, pourrait être un peu planté
