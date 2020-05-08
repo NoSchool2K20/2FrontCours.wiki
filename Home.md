@@ -72,7 +72,10 @@ L'infrastructure utilisé pour le déploiement de notre application est celle de
 <br/>--TODO--
 
 ### Méthode de déploiement locale
-Cette information est développée dans le README.md du projet
+Cette information est développée dans le [README.md] (https://github.com/NoSchool2K20/2FrontCours/blob/master/README.md#installation) du projet
 
-## <a id="ameliorations"></a>Nos axes d'améliorations
-- Pour pouvoir livrer un programme fonctionnel dans les temps, nous avons privilégié la fonctionnalité à la qualité esthétique. Ainsi, certains affichages, notamment celui du forum, pourrait être un peu planté
+## <a id="ameliorations"></a>Les axes d'améliorations
+- Pour pouvoir livrer un programme fonctionnel dans les temps, nous avons privilégié la fonctionnalité à la qualité esthétique. Ainsi, certains affichages, notamment celui du forum, pourrait être un peu affiché avec un style de base
+- Pour facilité les développements de l'équipe 3 - Forum, le token a été substitué par le nom d'utilisateur dans le path d'accès au module. Peut être néanmoins que l'utilisation du token plutôt que le nom d'utilisateur était un impératif et qu'il serait bon de corriger cela pour une prochaine version
+- Pour des raisons de sécurité, il aurait été préférable qu'une solution de récupération des informations d'un token soit mise à disposition en Back plutôt que de devoir développer une solution côté Front, sachant aussi que nous ne pouvons jamais faire confiance à un front pour le fonctionnement d'un élément (notamment selon les navigateurs utilisés, leurs versions et leurs interprétations du langage) ou encore en assurer la sécurité de l'information. Ceci reste néanmoins un risque acceptable vis-à-vis de la sécurité du protocole HTTPS et du langage en lui-même.
+- Pour des raisons de sécurité encore une fois, il aurait préférable que le token soit stocké dans un cookie plutôt que dans le LocalStorage, notamment parce que le LocalStorage est en lecture libre de toute personne ou de tout programme souhaitant consulter l'élément.
