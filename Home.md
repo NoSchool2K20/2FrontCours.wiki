@@ -66,23 +66,43 @@ Pour intégrer les différents composants, nous avons utilisé la méthode 'copi
 
 Connexion
 
+[Connexion](img/connexion.png "Connexion")
+
 Page d'accueil profil Nouveau
+
+[Accueil profil nouveau](img/accueilNouveau.png "Accueil profil nouveau")
 
 Demande d'élévation
 
+[Demande d'élévation](img/demandeElevation.png "Demande d'élévation")
+
 Accueil profil Etudiant
+
+[Accueil profil étudiant](img/accueilEtudiant.png "Accueil profil étudiant")
 
 Visualisation d'un cours
 
+[Visualisation d'un cours](img/consultationCours.png "Consultation d'un cours")
+
 Affichage du forum
+
+[Affichage du forum](img/affichageForum.png "Affichage du forum")
 
 Accueil profil Professeur
 
+[Accueil profil professeur](img/accueilProf.png "Accueil profil professeur")
+
 Ajout d'un cours
+
+[Ajout d'un cours](img/addCours.png "Ajout d'un cours")
 
 Accueil profil Administrateur
 
+[Accueil profil administrateur](img/accueilAdmin.png "Accueil profil administrateur")
+
 Demandes d'élévations
+
+[Demandes d'élévation](img/demandes.png "Demandes d'élévation")
 
 ## <a id="realisations"></a>Nos difficultés
 - Le language, que nous ne maîtrisions pas vraiment
