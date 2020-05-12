@@ -62,6 +62,28 @@ Pour intégrer les différents composants, nous avons utilisé la méthode 'copi
   - Récupérer les informations d'un utilisateur, y compris le Token généré à sa connexion
   - Réaliser les demandes d'élévation, et pouvoir les accepter ou non
 
+### Visuels Finaux
+
+Connexion
+
+Page d'accueil profil Nouveau
+
+Demande d'élévation
+
+Accueil profil Etudiant
+
+Visualisation d'un cours
+
+Affichage du forum
+
+Accueil profil Professeur
+
+Ajout d'un cours
+
+Accueil profil Administrateur
+
+Demandes d'élévations
+
 ## <a id="realisations"></a>Nos difficultés
 - Le language, que nous ne maîtrisions pas vraiment
 - Les contraintes de travail avec le confinement, et notamment l'obligation de travailler en pair-programming à distance sur un seul ordinateur
