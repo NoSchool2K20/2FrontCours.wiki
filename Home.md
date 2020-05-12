@@ -12,6 +12,7 @@ Par Léa Vandamme, Axelle Cess et Aymerick Antonelli
 Notre application est fonctionnelle et répond au mieux aux besoins exprimés par le client.
 <br/> L'ensemble des fonctionnalités et contraintes exprimés par le client pour notre projet sont fonctionnelles.
 <br/> L'application est présentable : le style permet à un utilisateur de s'y retrouver facilement sur le site mais pourrait être vraiment perfectionné.
+<br/> Malgré les contraintes actuelles nous sommes tous les 3 satisfaits de livrer un code fonctionnel. Malheureusement, avec nos soucis techniques, nous avons dû nous organiser comme nous le pouvions, ça a vraiment été le point noir de ce projet. Cela a rendu les développements plus longs, et donc nous avons été très justes en temps sur la fin.
 
 <br/><br/> Nous développons toutes les parties du bilan dans la suite de cette synthèse
 
@@ -22,7 +23,7 @@ Nous avons travaillé sur Ubuntu équipé de node.js. Les développements, eux, 
 ### Développement
 Nous avons travaillé en pair programming pour une raison simple : nous n'arrivions pas, Axelle et Aymerick, à déployer un environnement de développement sur nos différents postes. Léa, disposant d'un PC nativement sous Ubuntu, était parvenue, elle, à déployer les outils nécessaires.
 <br/><br/>
-Nous nous retrouvions donc régulièrement sur Discord (une après-midi par semaine minimum), d'où Léa nous partageait son écran et d'où nous continuions le développement.
+Nous nous retrouvions donc régulièrement sur Discord (une après-midi par semaine minimum), d'où Léa nous partageait son écran si besoin, et d'où nous continuions le développement. Étant donné que nous n'avions qu'un ordinateur disponible, il ne nous a pas été utile d'utiliser un outil tel que Trello ou Jira pour suivre l'avancement du projet ou répartir les tâches. Seules les décisions sur les priorités des tâches ont été gérées, sur Discord en audio.
 
 ### Tests
 Nous avons réalisé des tests fonctionnels avec [Cypress](https://www.cypress.io/). Cet outil nous a permis de simuler des scénarios respectant le cahier des charges et la transmission des bonnes informations.
@@ -77,8 +78,15 @@ L'infrastructure utilisé pour le déploiement de notre application devait être
 ### Méthode de déploiement locale
 Cette information est développée dans le [README.md] (https://github.com/NoSchool2K20/2FrontCours/blob/master/README.md#installation) du projet
 
+## Communication
+
+Une de nos risque identifié en début de projet était la communication et la compréhension entre les groupes. Au final, nous n'avons pas vraiment eu de soucis là dessus, malgré les contraintes de distances. Chaque groupe a pu être très réactif, c'est un élément qui a vraiment joué dans la réussite du projet, selon nous. Les contacts se faisaient principalement via Discord, lors de notre réunion hebdomadaire du mardi mais aussi en dehors si besoin. 
+<br/><br/>
+Pour un premier projet commun au groupe, c'est une belle réussite.
+
 ## <a id="ameliorations"></a>Les axes d'améliorations
-- Pour pouvoir livrer un programme fonctionnel dans les temps, nous avons privilégié la fonctionnalité à la qualité esthétique. Ainsi, certains affichages, notamment celui du forum, pourrait être vraiment retravaillé
-- Pour facilité les développements de l'équipe 3 - Forum, le token a été substitué par le nom d'utilisateur dans le path d'accès au module. Peut être néanmoins que l'utilisation du token plutôt que le nom d'utilisateur était un impératif et qu'il serait bon de corriger cela pour une prochaine version
+- Pour pouvoir livrer un programme fonctionnel dans les temps, nous avons privilégié la fonctionnalité à la qualité esthétique. Ainsi, certains affichages, notamment celui de l'intégration du forum, pourraient être vraiment retravaillés.
+- Pour faciliter les développements de l'équipe 3 - Forum, le token a été substitué par le nom d'utilisateur dans le Path d'accès au module. Peut être néanmoins que l'utilisation du token plutôt que le nom d'utilisateur était un impératif et qu'il serait bon de corriger cela pour une prochaine version.
 - Pour des raisons de sécurité, il aurait été préférable qu'une solution de récupération des informations d'un token soit mise à disposition en Back plutôt que de devoir développer une solution côté Front, sachant aussi que nous ne pouvons jamais faire confiance à un front pour le fonctionnement d'un élément (notamment selon les navigateurs utilisés, leurs versions et leurs interprétations du langage) ou encore en assurer la sécurité de l'information. Ceci reste néanmoins un risque acceptable vis-à-vis de la sécurité du langage en lui-même.
 - Pour des raisons de sécurité encore une fois, il aurait préférable que le token soit stocké dans un cookie plutôt que dans le LocalStorage, notamment parce que le LocalStorage est en lecture libre de toute personne ou de tout programme souhaitant consulter l'élément.
+- Pour finir, il est évident que le déploiement est indispensable et devrait être réaliser le plus rapidement possible.
