@@ -29,7 +29,7 @@ Nous nous retrouvions donc régulièrement sur Discord (une après-midi par sema
 ### Tests
 Nous avons réalisé des tests fonctionnels avec [Cypress](https://www.cypress.io/). Cet outil nous a permis de simuler des scénarios respectant le cahier des charges et la transmission des bonnes informations.
 <br/><br/>
-Les scénarios sont accessibles depuis le code source, sous le fichier _integrationTests.js_, et sont exécutables depuis la commande `sudo node_modules/.bin/cypress open`
+Les scénarios sont accessibles depuis le code source, sous le fichier _integrationTests.js_, et sont exécutables depuis la commande `sudo node_modules/.bin/cypress open` ou `./node_modules/.bin/cypress open`.
 <br/><br/>
 Nous avons choisi de tester avec Cypress, étant donné que nous avions déjà utilisé cet outil auparavant, et qu'il s'était montré efficace et simple à prendre en main. Le but de ces tests est de voir si toutes les redirections et affichages se font correctement, car c'était notre mission première dans ce projet. Ainsi, nous utilisons beaucoup de tests permettant de vérifier que nous avons bien le bon Path à chaque action, et que les éléments des différentes pages sont bien présents.
 
