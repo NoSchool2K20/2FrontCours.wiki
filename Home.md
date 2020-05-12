@@ -6,7 +6,8 @@ Par Léa Vandamme, Axelle Cess et Aymerick Antonelli
 3. [Réalisations](#realisations)
 4. [Nos difficultés](#difficulties)
 5. [Déploiement de l'application](#appdeployement)
-6. [Axes d'améliorations](#ameliorations)
+6. [Communication](#communication)
+7. [Axes d'améliorations](#ameliorations)
 
 ## <a id="bilan"></a>Bilan du projet
 Notre application est fonctionnelle et répond au mieux aux besoins exprimés par le client.
@@ -78,7 +79,7 @@ L'infrastructure utilisé pour le déploiement de notre application devait être
 ### Méthode de déploiement locale
 Cette information est développée dans le [README.md] (https://github.com/NoSchool2K20/2FrontCours/blob/master/README.md#installation) du projet
 
-## Communication
+## <a id="communication"></a>Communication
 
 Une de nos risque identifié en début de projet était la communication et la compréhension entre les groupes. Au final, nous n'avons pas vraiment eu de soucis là dessus, malgré les contraintes de distances. Chaque groupe a pu être très réactif, c'est un élément qui a vraiment joué dans la réussite du projet, selon nous. Les contacts se faisaient principalement via Discord, lors de notre réunion hebdomadaire du mardi mais aussi en dehors si besoin. 
 <br/><br/>
